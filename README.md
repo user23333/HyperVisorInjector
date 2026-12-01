@@ -127,5 +127,5 @@ To apply the changes, you will need to reboot the system.
 - Q: does it work for all games | A: yes this does works for all games 
 - Q: can i create threads in my dll? | A: Yes since we emulate anticheats with this injector you can create threads
 - Q: Is there a risk of me using this ? | A: Of course there is as anything public can become detected 
-- Q: If i purchase do i get the same source as the public version | A: No you get a completly private source code that only you will have
+- Q: If i purchase do i get the same source as the public version | A: No you get nothing
 
